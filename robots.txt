@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adbindra.github.io/juniper-sage-floral-studio/sitemap.xml
