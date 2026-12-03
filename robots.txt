@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /teasoft-site.json
 
 Sitemap: https://adbindra.github.io/juniper-sage-floral-studio/sitemap.xml
